@@ -1,0 +1,3915 @@
+[
+{
+    "model": "contenttypes.contenttype",
+    "pk": 1,
+    "fields": {
+        "app_label": "admin",
+        "model": "logentry"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 2,
+    "fields": {
+        "app_label": "auth",
+        "model": "permission"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 3,
+    "fields": {
+        "app_label": "auth",
+        "model": "group"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 4,
+    "fields": {
+        "app_label": "contenttypes",
+        "model": "contenttype"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 5,
+    "fields": {
+        "app_label": "sessions",
+        "model": "session"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 6,
+    "fields": {
+        "app_label": "index",
+        "model": "contact"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 7,
+    "fields": {
+        "app_label": "index",
+        "model": "whatsapp"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 8,
+    "fields": {
+        "app_label": "user",
+        "model": "customuser"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 9,
+    "fields": {
+        "app_label": "user",
+        "model": "pay_method"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 10,
+    "fields": {
+        "app_label": "user",
+        "model": "payment"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 11,
+    "fields": {
+        "app_label": "user",
+        "model": "plan"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 12,
+    "fields": {
+        "app_label": "user",
+        "model": "profit"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 13,
+    "fields": {
+        "app_label": "user",
+        "model": "join_plan"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 14,
+    "fields": {
+        "app_label": "user",
+        "model": "pin"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 15,
+    "fields": {
+        "app_label": "user",
+        "model": "withdraw"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 16,
+    "fields": {
+        "app_label": "user",
+        "model": "changepassword"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 17,
+    "fields": {
+        "app_label": "user",
+        "model": "changepasswordcode"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 18,
+    "fields": {
+        "app_label": "user",
+        "model": "wallet"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 19,
+    "fields": {
+        "app_label": "user",
+        "model": "trade"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 20,
+    "fields": {
+        "app_label": "user",
+        "model": "kyc"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 21,
+    "fields": {
+        "app_label": "user",
+        "model": "stock"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 22,
+    "fields": {
+        "app_label": "user",
+        "model": "copypro"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "pk": 23,
+    "fields": {
+        "app_label": "user",
+        "model": "sub"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "1x6izqvk3debadl0flijqs5br1v1p1oe",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-20T05:06:38.467"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "7rgapw7wqqkxps4dsjhopc2yx9anh77s",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-26T03:48:35.658"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "8yr2btzus728l3ox48dtu8imvs8i7z0i",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-04-07T20:19:57.336"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "a1e8u0hfdb6ds3ug7r10j2sc8lcucluk",
+    "fields": {
+        "session_data": "NDcxY2ExNDhlZjFiNDViYzI0ZDY5ODIxMGNiMzk5ODc5YmZhNjgzNzp7Il9hdXRoX3VzZXJfaWQiOiI5IiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiJkOGQ5MjJlOWNkNGJhNjQwMjdkODM5NWEzMDQzMjI2OWY1ZTY1Mjc0In0=",
+        "expire_date": "2025-04-01T01:03:16.567"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "b54fak3l89caqnfdpyyc0iczzuqtwgny",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-04-08T13:44:00.857"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "bpghf6opulh5p95vm9v9gboarsapapfm",
+    "fields": {
+        "session_data": "NDcxY2ExNDhlZjFiNDViYzI0ZDY5ODIxMGNiMzk5ODc5YmZhNjgzNzp7Il9hdXRoX3VzZXJfaWQiOiI5IiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiJkOGQ5MjJlOWNkNGJhNjQwMjdkODM5NWEzMDQzMjI2OWY1ZTY1Mjc0In0=",
+        "expire_date": "2025-03-31T20:26:02.665"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "daoqvxz18h0dy8iwpoq17ft05yrr13rm",
+    "fields": {
+        "session_data": "MmU3YTJiZGU0ODFmMjFkMTZkNTM1ZDA1MDdhODg4YWM1NWM1NWQ0ZDp7Il9hdXRoX3VzZXJfaWQiOiI0IiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIxZDZlOGUxYThkYjJiNDI4M2UwNzFhODFlYWViZmY3ZjEzYjQ5ZTc1In0=",
+        "expire_date": "2025-03-19T20:36:47.325"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "elb5snyk6bb83tcekz277n6tch0f52mg",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-15T15:50:47.021"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "ezdka3yaoyqtn6a4f6too9e7eojh0h6v",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-04-02T15:11:22.781"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "fa7pbfq591mu6ir666suho6zwigv1ap9",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-18T19:58:40.606"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "hvulszj8i4xh6lg9iblh2vsx4a2obte7",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-16T17:47:24.718"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "iryla0wyh5v6q3rgyngrry9njaj940mi",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-19T18:38:36.276"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "k1qae8c6zlqayvtrnx9h61wdf0tme76x",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-03-18T16:48:25.955"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "koqpvkse28um2ybh5qbdpydl10qtwktg",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-04-02T19:35:33.913"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "m1r3piswnfjcy6ik2btnb0c756609y9r",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-03-18T21:07:29.430"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "n0qk2m8ukr7g4x5snkmpjombpbpmywgp",
+    "fields": {
+        "session_data": "OWZjMzY1OTExZTMzYWM3MDJjMTIxMWIyNTZkODBmZmViZDI0MWMxODp7Il9hdXRoX3VzZXJfaWQiOiIyIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIwMTkwM2ZhNGRmMGVjY2E1ZjIxYjA2NDViYmI3NzA5OTQxOTJhNmQxIn0=",
+        "expire_date": "2025-03-15T16:03:20.400"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "nxpxhv5jkknr48f6chphbk7ax2827wos",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-04-08T09:55:07.540"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "oso7kcejq0l2dfebt18klhjh21gvf976",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-22T00:34:44.586"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "q07gh06bk5bmr73ns1sjd427u5ckqmmc",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-04-04T12:51:16.281"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "vtio80xs1afld59ip6btzuubyfumnw7j",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-31T03:53:53.407"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "vwif7owd3qsho75bdtc1nttp46ztv9ji",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-03-22T20:21:47.014"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "vzuxqltpbjwv77b7u1k6gvf9zdfwuvv2",
+    "fields": {
+        "session_data": "MTE3Y2M5MzYyOTAyMjlhMDE5NzQ0Y2Y1OGMxYTVjODg3YWNlZGU4ODp7Il9hdXRoX3VzZXJfaWQiOiIzIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiIyZDZlZWViOGVlYTgzMzI2ZTc4YmNjYzhiOGJjMDU0ZmQ0YmY2NmNhIn0=",
+        "expire_date": "2025-03-18T06:41:55.744"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "y8pkl48j4d85xk45z782wfryxzt4hb68",
+    "fields": {
+        "session_data": "ZjQ1NThiNDNmMWMzNWZiNDZiY2ZmYzY1OTYwYTVhMWM1Y2QyNmRmNzp7Il9hdXRoX3VzZXJfaWQiOiIxIiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiI4N2RhMTQxMjdjNzg3Y2EzOTE3MTc1ZDMzYzliMTY5NmMyYWViMWI1In0=",
+        "expire_date": "2025-03-29T15:13:53.945"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "z5ivospf576cqyjk17i7w8eqatkfrgn8",
+    "fields": {
+        "session_data": "NDcxY2ExNDhlZjFiNDViYzI0ZDY5ODIxMGNiMzk5ODc5YmZhNjgzNzp7Il9hdXRoX3VzZXJfaWQiOiI5IiwiX2F1dGhfdXNlcl9iYWNrZW5kIjoiZGphbmdvLmNvbnRyaWIuYXV0aC5iYWNrZW5kcy5Nb2RlbEJhY2tlbmQiLCJfYXV0aF91c2VyX2hhc2giOiJkOGQ5MjJlOWNkNGJhNjQwMjdkODM5NWEzMDQzMjI2OWY1ZTY1Mjc0In0=",
+        "expire_date": "2025-04-01T05:45:28.847"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 1,
+    "fields": {
+        "name": "EURUSD",
+        "link": "FX:EURUSD",
+        "slug": "eurusd",
+        "category": "FX"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 2,
+    "fields": {
+        "name": "NVDA",
+        "link": "NASDAQ:NVDA",
+        "slug": "nvda",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 3,
+    "fields": {
+        "name": "TSLA",
+        "link": "NASDAQ:TSLA",
+        "slug": "tsla",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 4,
+    "fields": {
+        "name": "APPL",
+        "link": "NASDAQ:APPL",
+        "slug": "appl",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 5,
+    "fields": {
+        "name": "AMZN",
+        "link": "NASDAQ:AMZN",
+        "slug": "amzn",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 6,
+    "fields": {
+        "name": "META",
+        "link": "NASDAQ:META",
+        "slug": "meta",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 7,
+    "fields": {
+        "name": "MSFT",
+        "link": "NASDAQ:MSFT",
+        "slug": "msft",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 8,
+    "fields": {
+        "name": "AMD",
+        "link": "NASDAQ:AMD",
+        "slug": "amd",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 9,
+    "fields": {
+        "name": "GOOGL",
+        "link": "NASDAQ:GOOGL",
+        "slug": "googl",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 10,
+    "fields": {
+        "name": "COIN",
+        "link": "NASDAQ:COIN",
+        "slug": "coin",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 11,
+    "fields": {
+        "name": "NFLX",
+        "link": "NASDAQ:NFLX",
+        "slug": "nflx",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 12,
+    "fields": {
+        "name": "BABA",
+        "link": "NYSE:BABA",
+        "slug": "baba",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 13,
+    "fields": {
+        "name": "INTC",
+        "link": "NASDAQ:INTC",
+        "slug": "intc",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 14,
+    "fields": {
+        "name": "MARA",
+        "link": "NASDAQ:MARA",
+        "slug": "mara",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 15,
+    "fields": {
+        "name": "HOOD",
+        "link": "NASDAQ:HOOD",
+        "slug": "hood",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 16,
+    "fields": {
+        "name": "HIMS",
+        "link": "NYSE:HIMS",
+        "slug": "hims",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 17,
+    "fields": {
+        "name": "SOFI",
+        "link": "NASDAQ:SOFI",
+        "slug": "sofi",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 18,
+    "fields": {
+        "name": "PYPL",
+        "link": "NASDAQ:PYPL",
+        "slug": "pypl",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 19,
+    "fields": {
+        "name": "GME",
+        "link": "NYSE:GME",
+        "slug": "gme",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 20,
+    "fields": {
+        "name": "WMT",
+        "link": "NYSE:WMT",
+        "slug": "wmt",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 21,
+    "fields": {
+        "name": "SNOW",
+        "link": "NYSE:SNOW",
+        "slug": "snow",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 22,
+    "fields": {
+        "name": "CRWD",
+        "link": "NASDAQ:CRWD",
+        "slug": "crwd",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 23,
+    "fields": {
+        "name": "COST",
+        "link": "NASDAQ:COST",
+        "slug": "cost",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 24,
+    "fields": {
+        "name": "UBER",
+        "link": "NYSE:UBER",
+        "slug": "uber",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 25,
+    "fields": {
+        "name": "BAC",
+        "link": "NYSE:BAC",
+        "slug": "bac",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 26,
+    "fields": {
+        "name": "SHOP",
+        "link": "NYSE:SHOP",
+        "slug": "shop",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 27,
+    "fields": {
+        "name": "RDDT",
+        "link": "NYSE:RDDT",
+        "slug": "rddt",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 28,
+    "fields": {
+        "name": "DELL",
+        "link": "NYSE:DELL",
+        "slug": "dell",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 29,
+    "fields": {
+        "name": "ADBE",
+        "link": "NASDAQ:ADBE",
+        "slug": "adbe",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 30,
+    "fields": {
+        "name": "QCOM",
+        "link": "NASDAQ:QCOM",
+        "slug": "qcom",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 31,
+    "fields": {
+        "name": "BTCUSDT",
+        "link": "BINANCE:BTCUSDT",
+        "slug": "btcusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 32,
+    "fields": {
+        "name": "AAVEUSDT",
+        "link": "BINANCE:AAVEUSD",
+        "slug": "aaveusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 34,
+    "fields": {
+        "name": "C98USDT",
+        "link": "BINANCE:C98USDT",
+        "slug": "c98usdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 35,
+    "fields": {
+        "name": "SUSHIUSDT",
+        "link": "BINANCE:SUSHIUSD",
+        "slug": "sushiusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 36,
+    "fields": {
+        "name": "ETHBTC",
+        "link": "BINANCE:ETHBTC",
+        "slug": "ethbtc",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 37,
+    "fields": {
+        "name": "CELOUSDT",
+        "link": "BINANCE:CELOUSDT",
+        "slug": "celousdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 38,
+    "fields": {
+        "name": "VETUSDT",
+        "link": "BINANCE:VETUSDT",
+        "slug": "vetusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 39,
+    "fields": {
+        "name": "NEARUSDT",
+        "link": "BINANCE:NEARUSDT",
+        "slug": "nearusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 40,
+    "fields": {
+        "name": "EOSUSDT",
+        "link": "BINANCE:EOSUSDT",
+        "slug": "eosusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 41,
+    "fields": {
+        "name": "ICPUSDT",
+        "link": "BINANCE:ICPUSDT",
+        "slug": "icpusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 42,
+    "fields": {
+        "name": "LTCUSDT",
+        "link": "BINANCE:LTCUSDT",
+        "slug": "ltcusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 43,
+    "fields": {
+        "name": "TRXUSDT",
+        "link": "BINANCE:TRXUSDT",
+        "slug": "trxusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 44,
+    "fields": {
+        "name": "EGLDUSDT",
+        "link": "BINANCE:EGLDUSDT",
+        "slug": "egldusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 45,
+    "fields": {
+        "name": "AXSUSDT",
+        "link": "AXSUSDT",
+        "slug": "axsusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 46,
+    "fields": {
+        "name": "SHIBUSDT",
+        "link": "BYBIT:SHIBUSDT",
+        "slug": "shibusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 47,
+    "fields": {
+        "name": "ALGOUSDT",
+        "link": "BINANCE:ALGOUSDT",
+        "slug": "algousdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 48,
+    "fields": {
+        "name": "LINKUSDT",
+        "link": "BINANCE:LINKUSDT",
+        "slug": "linkusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 49,
+    "fields": {
+        "name": "ONEUSDT",
+        "link": "BINANCE:ONEUSDT",
+        "slug": "oneusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 50,
+    "fields": {
+        "name": "MATICUSDT",
+        "link": "COINBASE:MATICUSDT",
+        "slug": "maticusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 51,
+    "fields": {
+        "name": "DOGEUSDT",
+        "link": "BINANCE:DOGEUSDT",
+        "slug": "dogeusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 52,
+    "fields": {
+        "name": "SLPUSDT",
+        "link": "BINANCE:SLPUSDT",
+        "slug": "slpusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 53,
+    "fields": {
+        "name": "CELRUSDT",
+        "link": "BINANCE:CELRUSD",
+        "slug": "celrusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 54,
+    "fields": {
+        "name": "ATOMUSDT",
+        "link": "BINANCE:ATOMUSDT",
+        "slug": "atomusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 55,
+    "fields": {
+        "name": "XTZUSDT",
+        "link": "BINANCE:XTZUSDT",
+        "slug": "xtzusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 56,
+    "fields": {
+        "name": "BNBUSDT",
+        "link": "BINANCE:BNBUSDT",
+        "slug": "bnbusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 57,
+    "fields": {
+        "name": "FTMUSDT",
+        "link": "BINANCEUS:FTMUSDT",
+        "slug": "ftmusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 58,
+    "fields": {
+        "name": "COTIUSDT",
+        "link": "BINANCE:COTIUSD",
+        "slug": "cotiusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 59,
+    "fields": {
+        "name": "XRPUSDT",
+        "link": "BINANCE:XRPUSDT",
+        "slug": "xrpusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 60,
+    "fields": {
+        "name": "LUNAUSDT",
+        "link": "BINANCE:LUNAUSDT",
+        "slug": "lunausdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 61,
+    "fields": {
+        "name": "DOTUSDT",
+        "link": "BINANCE:DOTUSDT",
+        "slug": "dotusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 62,
+    "fields": {
+        "name": "AVAXUSDT",
+        "link": "BINANCE:AVAXUSDT",
+        "slug": "avaxusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 63,
+    "fields": {
+        "name": "SOLUSDT",
+        "link": "BINANCE:SOLUSDT",
+        "slug": "solusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 64,
+    "fields": {
+        "name": "ADAUSDT",
+        "link": "BINANCE:ADAUSDT",
+        "slug": "adausdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 65,
+    "fields": {
+        "name": "ETHUSDT",
+        "link": "BINANCE:ETHUSDT",
+        "slug": "ethusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 1,
+    "fields": {
+        "name": "Bitcoin",
+        "wallet": "bc1qp2lfsj9yfg78jk3yyrp2zzjcw52k2pfsxgy483",
+        "image": "media_cdn/download_vgvevn",
+        "visible": true,
+        "slug": "bitcoin"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 2,
+    "fields": {
+        "name": "Ethereum",
+        "wallet": "0x1637a88f5200570c7672b8c84890D3e71f7DCB5c",
+        "image": "media_cdn/eth_dhxhuk",
+        "visible": true,
+        "slug": "ethereum"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 3,
+    "fields": {
+        "name": "Litecoin",
+        "wallet": "Lbz6hoqGYnrd6o2nJENMVgUdYDy7AB1Pmg",
+        "image": "media_cdn/litecoin_wv4jsj",
+        "visible": true,
+        "slug": "litecoin"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 4,
+    "fields": {
+        "name": "USDT ERC2O",
+        "wallet": "0x1637a88f5200570c7672b8c84890D3e71f7DCB5c",
+        "image": "media_cdn/erc_imprpz",
+        "visible": true,
+        "slug": "usdt-erc2o"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 5,
+    "fields": {
+        "name": "USDT TRC20",
+        "wallet": "TG5kJzGZQQ6ug2WSMvri9waDzDkkHC79bB",
+        "image": "media_cdn/TRC_g3ahig",
+        "visible": true,
+        "slug": "usdt-trc20"
+    }
+},
+{
+    "model": "user.copypro",
+    "pk": 1,
+    "fields": {
+        "fullname": "Mark Cuban",
+        "my_equity": "256,170",
+        "to_equity": "12,218,490",
+        "profit": "10,218,490",
+        "loss": "107,850",
+        "track_id": "665488901",
+        "risk": "10",
+        "min": "25000",
+        "copiers": "1809",
+        "image": "media_cdn/IMG_5340_2_l3nlvy",
+        "join": "2023-04-28T07:19:44",
+        "slug": "mark-cuban"
+    }
+},
+{
+    "model": "user.copypro",
+    "pk": 4,
+    "fields": {
+        "fullname": "Eric Worre",
+        "my_equity": "256170",
+        "to_equity": "12216490",
+        "profit": "1021249",
+        "loss": "84800",
+        "track_id": "443657882",
+        "risk": "10",
+        "min": "10000",
+        "copiers": "1860",
+        "image": "media_cdn/eric_y9lfqg",
+        "join": "2023-04-01T18:00:00",
+        "slug": "eric-worre"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 1,
+    "fields": {
+        "name": "Can add log entry",
+        "content_type": 1,
+        "codename": "add_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 2,
+    "fields": {
+        "name": "Can change log entry",
+        "content_type": 1,
+        "codename": "change_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 3,
+    "fields": {
+        "name": "Can delete log entry",
+        "content_type": 1,
+        "codename": "delete_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 4,
+    "fields": {
+        "name": "Can view log entry",
+        "content_type": 1,
+        "codename": "view_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 5,
+    "fields": {
+        "name": "Can add permission",
+        "content_type": 2,
+        "codename": "add_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 6,
+    "fields": {
+        "name": "Can change permission",
+        "content_type": 2,
+        "codename": "change_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 7,
+    "fields": {
+        "name": "Can delete permission",
+        "content_type": 2,
+        "codename": "delete_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 8,
+    "fields": {
+        "name": "Can view permission",
+        "content_type": 2,
+        "codename": "view_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 9,
+    "fields": {
+        "name": "Can add group",
+        "content_type": 3,
+        "codename": "add_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 10,
+    "fields": {
+        "name": "Can change group",
+        "content_type": 3,
+        "codename": "change_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 11,
+    "fields": {
+        "name": "Can delete group",
+        "content_type": 3,
+        "codename": "delete_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 12,
+    "fields": {
+        "name": "Can view group",
+        "content_type": 3,
+        "codename": "view_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 13,
+    "fields": {
+        "name": "Can add content type",
+        "content_type": 4,
+        "codename": "add_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 14,
+    "fields": {
+        "name": "Can change content type",
+        "content_type": 4,
+        "codename": "change_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 15,
+    "fields": {
+        "name": "Can delete content type",
+        "content_type": 4,
+        "codename": "delete_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 16,
+    "fields": {
+        "name": "Can view content type",
+        "content_type": 4,
+        "codename": "view_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 17,
+    "fields": {
+        "name": "Can add session",
+        "content_type": 5,
+        "codename": "add_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 18,
+    "fields": {
+        "name": "Can change session",
+        "content_type": 5,
+        "codename": "change_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 19,
+    "fields": {
+        "name": "Can delete session",
+        "content_type": 5,
+        "codename": "delete_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 20,
+    "fields": {
+        "name": "Can view session",
+        "content_type": 5,
+        "codename": "view_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 21,
+    "fields": {
+        "name": "Can add contact",
+        "content_type": 6,
+        "codename": "add_contact"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 22,
+    "fields": {
+        "name": "Can change contact",
+        "content_type": 6,
+        "codename": "change_contact"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 23,
+    "fields": {
+        "name": "Can delete contact",
+        "content_type": 6,
+        "codename": "delete_contact"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 24,
+    "fields": {
+        "name": "Can view contact",
+        "content_type": 6,
+        "codename": "view_contact"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 25,
+    "fields": {
+        "name": "Can add whatsapp",
+        "content_type": 7,
+        "codename": "add_whatsapp"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 26,
+    "fields": {
+        "name": "Can change whatsapp",
+        "content_type": 7,
+        "codename": "change_whatsapp"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 27,
+    "fields": {
+        "name": "Can delete whatsapp",
+        "content_type": 7,
+        "codename": "delete_whatsapp"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 28,
+    "fields": {
+        "name": "Can view whatsapp",
+        "content_type": 7,
+        "codename": "view_whatsapp"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 29,
+    "fields": {
+        "name": "Can add user",
+        "content_type": 8,
+        "codename": "add_customuser"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 30,
+    "fields": {
+        "name": "Can change user",
+        "content_type": 8,
+        "codename": "change_customuser"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 31,
+    "fields": {
+        "name": "Can delete user",
+        "content_type": 8,
+        "codename": "delete_customuser"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 32,
+    "fields": {
+        "name": "Can view user",
+        "content_type": 8,
+        "codename": "view_customuser"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 33,
+    "fields": {
+        "name": "Can add pay_method",
+        "content_type": 9,
+        "codename": "add_pay_method"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 34,
+    "fields": {
+        "name": "Can change pay_method",
+        "content_type": 9,
+        "codename": "change_pay_method"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 35,
+    "fields": {
+        "name": "Can delete pay_method",
+        "content_type": 9,
+        "codename": "delete_pay_method"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 36,
+    "fields": {
+        "name": "Can view pay_method",
+        "content_type": 9,
+        "codename": "view_pay_method"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 37,
+    "fields": {
+        "name": "Can add payment",
+        "content_type": 10,
+        "codename": "add_payment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 38,
+    "fields": {
+        "name": "Can change payment",
+        "content_type": 10,
+        "codename": "change_payment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 39,
+    "fields": {
+        "name": "Can delete payment",
+        "content_type": 10,
+        "codename": "delete_payment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 40,
+    "fields": {
+        "name": "Can view payment",
+        "content_type": 10,
+        "codename": "view_payment"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 41,
+    "fields": {
+        "name": "Can add plan",
+        "content_type": 11,
+        "codename": "add_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 42,
+    "fields": {
+        "name": "Can change plan",
+        "content_type": 11,
+        "codename": "change_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 43,
+    "fields": {
+        "name": "Can delete plan",
+        "content_type": 11,
+        "codename": "delete_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 44,
+    "fields": {
+        "name": "Can view plan",
+        "content_type": 11,
+        "codename": "view_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 45,
+    "fields": {
+        "name": "Can add profit",
+        "content_type": 12,
+        "codename": "add_profit"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 46,
+    "fields": {
+        "name": "Can change profit",
+        "content_type": 12,
+        "codename": "change_profit"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 47,
+    "fields": {
+        "name": "Can delete profit",
+        "content_type": 12,
+        "codename": "delete_profit"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 48,
+    "fields": {
+        "name": "Can view profit",
+        "content_type": 12,
+        "codename": "view_profit"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 49,
+    "fields": {
+        "name": "Can add join_ plan",
+        "content_type": 13,
+        "codename": "add_join_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 50,
+    "fields": {
+        "name": "Can change join_ plan",
+        "content_type": 13,
+        "codename": "change_join_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 51,
+    "fields": {
+        "name": "Can delete join_ plan",
+        "content_type": 13,
+        "codename": "delete_join_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 52,
+    "fields": {
+        "name": "Can view join_ plan",
+        "content_type": 13,
+        "codename": "view_join_plan"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 53,
+    "fields": {
+        "name": "Can add pin",
+        "content_type": 14,
+        "codename": "add_pin"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 54,
+    "fields": {
+        "name": "Can change pin",
+        "content_type": 14,
+        "codename": "change_pin"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 55,
+    "fields": {
+        "name": "Can delete pin",
+        "content_type": 14,
+        "codename": "delete_pin"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 56,
+    "fields": {
+        "name": "Can view pin",
+        "content_type": 14,
+        "codename": "view_pin"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 57,
+    "fields": {
+        "name": "Can add withdraw",
+        "content_type": 15,
+        "codename": "add_withdraw"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 58,
+    "fields": {
+        "name": "Can change withdraw",
+        "content_type": 15,
+        "codename": "change_withdraw"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 59,
+    "fields": {
+        "name": "Can delete withdraw",
+        "content_type": 15,
+        "codename": "delete_withdraw"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 60,
+    "fields": {
+        "name": "Can view withdraw",
+        "content_type": 15,
+        "codename": "view_withdraw"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 61,
+    "fields": {
+        "name": "Can add change password",
+        "content_type": 16,
+        "codename": "add_changepassword"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 62,
+    "fields": {
+        "name": "Can change change password",
+        "content_type": 16,
+        "codename": "change_changepassword"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 63,
+    "fields": {
+        "name": "Can delete change password",
+        "content_type": 16,
+        "codename": "delete_changepassword"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 64,
+    "fields": {
+        "name": "Can view change password",
+        "content_type": 16,
+        "codename": "view_changepassword"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 65,
+    "fields": {
+        "name": "Can add change password code",
+        "content_type": 17,
+        "codename": "add_changepasswordcode"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 66,
+    "fields": {
+        "name": "Can change change password code",
+        "content_type": 17,
+        "codename": "change_changepasswordcode"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 67,
+    "fields": {
+        "name": "Can delete change password code",
+        "content_type": 17,
+        "codename": "delete_changepasswordcode"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 68,
+    "fields": {
+        "name": "Can view change password code",
+        "content_type": 17,
+        "codename": "view_changepasswordcode"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 69,
+    "fields": {
+        "name": "Can add wallet",
+        "content_type": 18,
+        "codename": "add_wallet"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 70,
+    "fields": {
+        "name": "Can change wallet",
+        "content_type": 18,
+        "codename": "change_wallet"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 71,
+    "fields": {
+        "name": "Can delete wallet",
+        "content_type": 18,
+        "codename": "delete_wallet"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 72,
+    "fields": {
+        "name": "Can view wallet",
+        "content_type": 18,
+        "codename": "view_wallet"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 73,
+    "fields": {
+        "name": "Can add trade",
+        "content_type": 19,
+        "codename": "add_trade"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 74,
+    "fields": {
+        "name": "Can change trade",
+        "content_type": 19,
+        "codename": "change_trade"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 75,
+    "fields": {
+        "name": "Can delete trade",
+        "content_type": 19,
+        "codename": "delete_trade"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 76,
+    "fields": {
+        "name": "Can view trade",
+        "content_type": 19,
+        "codename": "view_trade"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 77,
+    "fields": {
+        "name": "Can add kyc",
+        "content_type": 20,
+        "codename": "add_kyc"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 78,
+    "fields": {
+        "name": "Can change kyc",
+        "content_type": 20,
+        "codename": "change_kyc"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 79,
+    "fields": {
+        "name": "Can delete kyc",
+        "content_type": 20,
+        "codename": "delete_kyc"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 80,
+    "fields": {
+        "name": "Can view kyc",
+        "content_type": 20,
+        "codename": "view_kyc"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 81,
+    "fields": {
+        "name": "Can add stock",
+        "content_type": 21,
+        "codename": "add_stock"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 82,
+    "fields": {
+        "name": "Can change stock",
+        "content_type": 21,
+        "codename": "change_stock"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 83,
+    "fields": {
+        "name": "Can delete stock",
+        "content_type": 21,
+        "codename": "delete_stock"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 84,
+    "fields": {
+        "name": "Can view stock",
+        "content_type": 21,
+        "codename": "view_stock"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 85,
+    "fields": {
+        "name": "Can add copypro",
+        "content_type": 22,
+        "codename": "add_copypro"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 86,
+    "fields": {
+        "name": "Can change copypro",
+        "content_type": 22,
+        "codename": "change_copypro"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 87,
+    "fields": {
+        "name": "Can delete copypro",
+        "content_type": 22,
+        "codename": "delete_copypro"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 88,
+    "fields": {
+        "name": "Can view copypro",
+        "content_type": 22,
+        "codename": "view_copypro"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 89,
+    "fields": {
+        "name": "Can add sub",
+        "content_type": 23,
+        "codename": "add_sub"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 90,
+    "fields": {
+        "name": "Can change sub",
+        "content_type": 23,
+        "codename": "change_sub"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 91,
+    "fields": {
+        "name": "Can delete sub",
+        "content_type": 23,
+        "codename": "delete_sub"
+    }
+},
+{
+    "model": "auth.permission",
+    "pk": 92,
+    "fields": {
+        "name": "Can view sub",
+        "content_type": 23,
+        "codename": "view_sub"
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$8NMeY6bdOYx4$2QkGyM/uVKa31B0T83CXogOdpTCHvAexMJIEcLx6UQ4=",
+        "last_login": "2025-03-25T09:55:07.384",
+        "is_superuser": true,
+        "username": "admin",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2025-03-01T09:15:14",
+        "fullname": "admin",
+        "phone": "987654321",
+        "country": "0",
+        "sex": "0",
+        "address": "0",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "https://res.cloudinary.com/danmybn7o/image/upload/v1649117194/media_cdn/pro_neycaw.png",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 2,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$vL6qqs9AEDRu$dqIEokqod3K3uyVZ+ycz/QKn2LGD9P0XwX0QYq85uaE=",
+        "last_login": "2025-03-01T16:03:20.255",
+        "is_superuser": false,
+        "username": "karlthomas ",
+        "first_name": "",
+        "last_name": "",
+        "email": "karlthomas2331@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-01T15:56:44.539",
+        "fullname": "karl",
+        "phone": "1124453773",
+        "country": "United States of America",
+        "sex": "male",
+        "address": "19th street",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/441545018_790762113150399_7207764874824234793_n_mla32d",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$GUaRTnH5lhiM$doBaLJydzfvl3p42fyku2u2zjX81FmIxQxY7f2J9K18=",
+        "last_login": "2025-03-25T13:44:00.714",
+        "is_superuser": false,
+        "username": "Taarideaux",
+        "first_name": "",
+        "last_name": "",
+        "email": "tarideaux@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-04T06:41:14",
+        "fullname": "Tiffaney Rideaux",
+        "phone": "3026504818",
+        "country": "United States of America",
+        "sex": "female",
+        "address": "1549 SE County Road 3137",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "66525",
+        "wal_bal": "644",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_0027_mdxxtg",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$9VyURUOaEXVM$J6JAhi+8jUhe//bjmcllLReq6OBod3TSMcqPZtwC16U=",
+        "last_login": "2025-03-05T20:36:47",
+        "is_superuser": false,
+        "username": "Welder",
+        "first_name": "",
+        "last_name": "",
+        "email": "fweldeer@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-05T20:29:35",
+        "fullname": "Frank",
+        "phone": "8065148609",
+        "country": "United States of America",
+        "sex": "female",
+        "address": "19th street",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "55120",
+        "wal_bal": "8500",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_5516_jkfjir",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 5,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$amNUi62BjvDm$5MItM4ftoEcTz2HQ7x8Daj43Okzip+VuSmL7dJ7ff0A=",
+        "last_login": "2025-03-08T01:38:22.821",
+        "is_superuser": false,
+        "username": "Guido",
+        "first_name": "",
+        "last_name": "",
+        "email": "r_barron@comcast.net",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-08T01:19:00.234",
+        "fullname": "Rene Barron",
+        "phone": "206-335-4953",
+        "country": "United States of America",
+        "sex": "male",
+        "address": "6408 Steilacoom Blvd SW",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/Screenshot_2025-02-01_at_11.38.16AM_css1b0",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 6,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$y3yhfdWxF0yj$TpG0n6d1ahxMj9Ylwfjk5S76QRMHnIgSuplDLW95hrw=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Sain",
+        "first_name": "",
+        "last_name": "",
+        "email": "western-layout.4j@icloud.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-10T20:29:38.881",
+        "fullname": "Ryan",
+        "phone": "5097030538",
+        "country": "United States of America",
+        "sex": "male",
+        "address": "125 N Pittsburg ",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/image_rhwxmz",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 7,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$mDeHFqZXRdsg$LYubrGMcBT2fx9Il0DpHWJjGUDafyejhWzI8e8s+hQ8=",
+        "last_login": "2025-03-12T19:25:14.787",
+        "is_superuser": false,
+        "username": "stacey12",
+        "first_name": "",
+        "last_name": "",
+        "email": "ra641769@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-11T23:45:36",
+        "fullname": "stacey rogers",
+        "phone": "122344556",
+        "country": "Austria",
+        "sex": "male",
+        "address": "19th street",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_8653_mj2btl",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 8,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$BKxBJ8VKJbjX$uph8/luoOfabsqPf2JPp/dCo2hIfr76vbCnn70CHd7I=",
+        "last_login": "2025-03-17T20:36:42",
+        "is_superuser": false,
+        "username": "Adelahamidi15",
+        "first_name": "",
+        "last_name": "",
+        "email": "adelahamidi15@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-15T03:09:35",
+        "fullname": "Adela Hamidi",
+        "phone": "+49 176 55746151",
+        "country": "Germany",
+        "sex": "female",
+        "address": "Tonndorfer Hauptstrasse 147a",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG-20250315-WA0001_grlkfs",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 9,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$KcBmCSgk7BKP$ieMyobVWoVk/wBfqVnk/rskpFScqPjceI3z/ogaJFAk=",
+        "last_login": "2025-03-18T05:45:28",
+        "is_superuser": false,
+        "username": "Kambishamidi",
+        "first_name": "",
+        "last_name": "",
+        "email": "kambishamidi17@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-17T20:25:02",
+        "fullname": "Kambiz Ahmad Rashid Hamidi",
+        "phone": "+4917658855078",
+        "country": "Germany",
+        "sex": "male",
+        "address": "Tonndorfer Hauptstrasse 147a",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "12064",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_20191125_205344_701_uobc2t",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 1,
+    "fields": {
+        "user": 4,
+        "name": "SHIBUSDT",
+        "profit": "10",
+        "duration": "5hours",
+        "ex": "market execution",
+        "order": "market execution",
+        "ammount": "500",
+        "approve": false,
+        "created": "2025-03-05T20:39:10.310",
+        "msg": "Running",
+        "total": "-----"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 2,
+    "fields": {
+        "user": 4,
+        "name": "Btcusdt",
+        "profit": "20",
+        "duration": "2 minutes",
+        "ex": "Market execution",
+        "order": "Market executions",
+        "ammount": "1000",
+        "approve": true,
+        "created": "2025-03-05T20:41:07.157",
+        "msg": "Won",
+        "total": "1500"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 3,
+    "fields": {
+        "user": 3,
+        "name": "LTCUSDT",
+        "profit": "45",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "4000",
+        "approve": true,
+        "created": "2025-03-06T00:33:55.665",
+        "msg": "Won",
+        "total": "5800"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 4,
+    "fields": {
+        "user": 3,
+        "name": "LINKUSDT",
+        "profit": "55",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "3500",
+        "approve": true,
+        "created": "2025-03-06T00:36:16.062",
+        "msg": "Won",
+        "total": "5425"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 5,
+    "fields": {
+        "user": 3,
+        "name": "BTCUSDT",
+        "profit": "75",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-06T00:38:07.716",
+        "msg": "Won",
+        "total": "8750"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 6,
+    "fields": {
+        "user": 4,
+        "name": "BTCUSDT",
+        "profit": "75",
+        "duration": "5hours",
+        "ex": "market execution",
+        "order": "Buy",
+        "ammount": "1000",
+        "approve": true,
+        "created": "2025-03-06T00:40:28.081",
+        "msg": "Running",
+        "total": "7500"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 7,
+    "fields": {
+        "user": 3,
+        "name": "ADAUSDT",
+        "profit": "75",
+        "duration": "30minutes",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "4000",
+        "approve": true,
+        "created": "2025-03-08T00:41:18.478",
+        "msg": "Won",
+        "total": "7000"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 8,
+    "fields": {
+        "user": 3,
+        "name": "AMZN",
+        "profit": "70",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-08T00:43:18.624",
+        "msg": "Won",
+        "total": "8500"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 9,
+    "fields": {
+        "user": 3,
+        "name": "BNBUSDT",
+        "profit": "55",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-08T00:45:26.904",
+        "msg": "Won",
+        "total": "7750"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 10,
+    "fields": {
+        "user": 3,
+        "name": "NEARUSDT",
+        "profit": "75",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "sell",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-12T19:29:22.349",
+        "msg": "Won",
+        "total": "8750"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 11,
+    "fields": {
+        "user": 3,
+        "name": "LTCUSDT",
+        "profit": "45",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "sell",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-12T19:31:21.715",
+        "msg": "Won",
+        "total": "7250"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 12,
+    "fields": {
+        "user": 3,
+        "name": "LTCUSDT",
+        "profit": "45",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "sell",
+        "ammount": "12000",
+        "approve": true,
+        "created": "2025-03-21T12:56:47.296",
+        "msg": "Won",
+        "total": "17400"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+        "action_time": "2025-03-02T17:45:20.136",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "1",
+        "object_repr": "EURUSD",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+        "action_time": "2025-03-02T17:47:11.290",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "1",
+        "object_repr": "admin",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"fullname\", \"phone\", \"is_email_verified\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+        "action_time": "2025-03-02T17:50:26.191",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "2",
+        "object_repr": "NVDA",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 4,
+    "fields": {
+        "action_time": "2025-03-02T20:42:51.950",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "3",
+        "object_repr": "TSLA",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 5,
+    "fields": {
+        "action_time": "2025-03-02T20:43:22.826",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "4",
+        "object_repr": "APPL",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 6,
+    "fields": {
+        "action_time": "2025-03-02T20:44:14.333",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "5",
+        "object_repr": "AMZN",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 7,
+    "fields": {
+        "action_time": "2025-03-02T20:46:11.790",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "6",
+        "object_repr": "META",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 8,
+    "fields": {
+        "action_time": "2025-03-02T20:46:56.607",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "7",
+        "object_repr": "MSFT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 9,
+    "fields": {
+        "action_time": "2025-03-02T20:47:21.900",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "8",
+        "object_repr": "AMD",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 10,
+    "fields": {
+        "action_time": "2025-03-02T20:49:06.488",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "9",
+        "object_repr": "GOOGL",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 11,
+    "fields": {
+        "action_time": "2025-03-02T20:49:42.410",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "10",
+        "object_repr": "COIN",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 12,
+    "fields": {
+        "action_time": "2025-03-02T20:50:18.207",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "11",
+        "object_repr": "NFLX",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 13,
+    "fields": {
+        "action_time": "2025-03-02T20:51:47.841",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "12",
+        "object_repr": "BABA",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 14,
+    "fields": {
+        "action_time": "2025-03-02T20:52:34.668",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "13",
+        "object_repr": "INTC",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 15,
+    "fields": {
+        "action_time": "2025-03-02T20:53:19.909",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "14",
+        "object_repr": "MARA",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 16,
+    "fields": {
+        "action_time": "2025-03-02T20:54:00.637",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "15",
+        "object_repr": "HOOD",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 17,
+    "fields": {
+        "action_time": "2025-03-02T20:54:24.489",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "16",
+        "object_repr": "HIMS",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 18,
+    "fields": {
+        "action_time": "2025-03-02T20:54:52.580",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "16",
+        "object_repr": "HIMS",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"link\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 19,
+    "fields": {
+        "action_time": "2025-03-02T20:55:13.376",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "12",
+        "object_repr": "BABA",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"link\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 20,
+    "fields": {
+        "action_time": "2025-03-02T20:56:56.414",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "17",
+        "object_repr": "SOFI",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 21,
+    "fields": {
+        "action_time": "2025-03-02T20:57:28.056",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "18",
+        "object_repr": "PYPL",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 22,
+    "fields": {
+        "action_time": "2025-03-02T20:57:59.509",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "19",
+        "object_repr": "GME",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 23,
+    "fields": {
+        "action_time": "2025-03-02T20:58:34.887",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "20",
+        "object_repr": "WMT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 24,
+    "fields": {
+        "action_time": "2025-03-02T20:59:05.198",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "21",
+        "object_repr": "SNOW",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 25,
+    "fields": {
+        "action_time": "2025-03-02T20:59:42.436",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "22",
+        "object_repr": "CRWD",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 26,
+    "fields": {
+        "action_time": "2025-03-02T21:00:03.287",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "23",
+        "object_repr": "COST",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 27,
+    "fields": {
+        "action_time": "2025-03-02T21:00:25.688",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "24",
+        "object_repr": "UBER",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 28,
+    "fields": {
+        "action_time": "2025-03-02T21:01:06.685",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "24",
+        "object_repr": "UBER",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"link\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 29,
+    "fields": {
+        "action_time": "2025-03-02T21:01:33.673",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "25",
+        "object_repr": "BAC",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 30,
+    "fields": {
+        "action_time": "2025-03-02T21:02:16.341",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "26",
+        "object_repr": "SHOP",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 31,
+    "fields": {
+        "action_time": "2025-03-02T21:02:39.241",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "27",
+        "object_repr": "RDDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 32,
+    "fields": {
+        "action_time": "2025-03-02T21:03:06.443",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "28",
+        "object_repr": "DELL",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 33,
+    "fields": {
+        "action_time": "2025-03-02T21:03:36.941",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "29",
+        "object_repr": "ADBE",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 34,
+    "fields": {
+        "action_time": "2025-03-02T21:04:12.438",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "30",
+        "object_repr": "QCOM",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 35,
+    "fields": {
+        "action_time": "2025-03-02T22:18:35.147",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "31",
+        "object_repr": "BTCUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 36,
+    "fields": {
+        "action_time": "2025-03-02T22:23:21.227",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "32",
+        "object_repr": "AAVEUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 37,
+    "fields": {
+        "action_time": "2025-03-02T22:23:23.542",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "33",
+        "object_repr": "AAVEUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 38,
+    "fields": {
+        "action_time": "2025-03-02T22:26:20.498",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "33",
+        "object_repr": "AAVEUSDT",
+        "action_flag": 3,
+        "change_message": ""
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 39,
+    "fields": {
+        "action_time": "2025-03-02T22:29:06.141",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "34",
+        "object_repr": "C98USDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 40,
+    "fields": {
+        "action_time": "2025-03-02T22:30:46.730",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "35",
+        "object_repr": "SUSHIUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 41,
+    "fields": {
+        "action_time": "2025-03-02T22:34:03.052",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "36",
+        "object_repr": "ETHBTC",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 42,
+    "fields": {
+        "action_time": "2025-03-02T22:40:40.320",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "37",
+        "object_repr": "CELOUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 43,
+    "fields": {
+        "action_time": "2025-03-02T22:42:34.543",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "38",
+        "object_repr": "VETUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 44,
+    "fields": {
+        "action_time": "2025-03-02T22:46:08.447",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "39",
+        "object_repr": "NEARUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 45,
+    "fields": {
+        "action_time": "2025-03-02T22:47:22.637",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "40",
+        "object_repr": "EOSUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 46,
+    "fields": {
+        "action_time": "2025-03-02T22:56:25.340",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "41",
+        "object_repr": "ICPUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 47,
+    "fields": {
+        "action_time": "2025-03-02T22:58:41.048",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "42",
+        "object_repr": "LTCUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 48,
+    "fields": {
+        "action_time": "2025-03-02T23:02:02.882",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "43",
+        "object_repr": "TRXUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 49,
+    "fields": {
+        "action_time": "2025-03-03T02:13:22.679",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "44",
+        "object_repr": "EGLDUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 50,
+    "fields": {
+        "action_time": "2025-03-03T02:14:54.942",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "45",
+        "object_repr": "AXSUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 51,
+    "fields": {
+        "action_time": "2025-03-03T02:17:26.111",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "46",
+        "object_repr": "SHIBUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 52,
+    "fields": {
+        "action_time": "2025-03-03T02:18:27.836",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "47",
+        "object_repr": "ALGOUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 53,
+    "fields": {
+        "action_time": "2025-03-03T02:28:31.987",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "48",
+        "object_repr": "LINKUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 54,
+    "fields": {
+        "action_time": "2025-03-03T02:29:45.799",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "49",
+        "object_repr": "ONEUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 55,
+    "fields": {
+        "action_time": "2025-03-03T02:31:17.336",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "50",
+        "object_repr": "MATICUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 56,
+    "fields": {
+        "action_time": "2025-03-03T02:42:39.087",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "51",
+        "object_repr": "DOGEUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 57,
+    "fields": {
+        "action_time": "2025-03-03T02:44:11.574",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "52",
+        "object_repr": "SLPUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 58,
+    "fields": {
+        "action_time": "2025-03-03T02:46:58.214",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "53",
+        "object_repr": "CELRUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 59,
+    "fields": {
+        "action_time": "2025-03-03T02:48:41.875",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "54",
+        "object_repr": "ATOMUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 60,
+    "fields": {
+        "action_time": "2025-03-03T02:49:56.283",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "55",
+        "object_repr": "XTZUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 61,
+    "fields": {
+        "action_time": "2025-03-03T02:51:47.601",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "56",
+        "object_repr": "BNBUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 62,
+    "fields": {
+        "action_time": "2025-03-03T02:54:42.094",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "57",
+        "object_repr": "FTMUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 63,
+    "fields": {
+        "action_time": "2025-03-03T02:56:21.992",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "58",
+        "object_repr": "COTIUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 64,
+    "fields": {
+        "action_time": "2025-03-03T02:58:10.624",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "59",
+        "object_repr": "XRPUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 65,
+    "fields": {
+        "action_time": "2025-03-03T02:59:06.811",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "60",
+        "object_repr": "LUNAUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 66,
+    "fields": {
+        "action_time": "2025-03-03T03:00:22.161",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "61",
+        "object_repr": "DOTUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 67,
+    "fields": {
+        "action_time": "2025-03-03T03:01:47.942",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "62",
+        "object_repr": "AVAXUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 68,
+    "fields": {
+        "action_time": "2025-03-03T03:02:49.791",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "63",
+        "object_repr": "SOLUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 69,
+    "fields": {
+        "action_time": "2025-03-03T03:03:50.564",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "64",
+        "object_repr": "ADAUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 70,
+    "fields": {
+        "action_time": "2025-03-03T03:05:56.196",
+        "user": 1,
+        "content_type": 21,
+        "object_id": "65",
+        "object_repr": "ETHUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 71,
+    "fields": {
+        "action_time": "2025-03-03T12:04:59.222",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "1",
+        "object_repr": "Mark Cuban",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 72,
+    "fields": {
+        "action_time": "2025-03-03T12:05:02.026",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "2",
+        "object_repr": "Mark Cuban",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 73,
+    "fields": {
+        "action_time": "2025-03-03T12:05:05.201",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "3",
+        "object_repr": "Mark Cuban",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 74,
+    "fields": {
+        "action_time": "2025-03-03T12:05:22.620",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "3",
+        "object_repr": "Mark Cuban",
+        "action_flag": 3,
+        "change_message": ""
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 75,
+    "fields": {
+        "action_time": "2025-03-03T12:05:46.535",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "2",
+        "object_repr": "Mark Cuban",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 76,
+    "fields": {
+        "action_time": "2025-03-03T12:06:06.059",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "2",
+        "object_repr": "Mark Cuban",
+        "action_flag": 3,
+        "change_message": ""
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 77,
+    "fields": {
+        "action_time": "2025-03-03T12:34:36.017",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "1",
+        "object_repr": "Bitcoin",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 78,
+    "fields": {
+        "action_time": "2025-03-03T14:46:51.199",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "2",
+        "object_repr": "Ethereum",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 79,
+    "fields": {
+        "action_time": "2025-03-03T14:49:30.106",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "3",
+        "object_repr": "Litecoin",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 80,
+    "fields": {
+        "action_time": "2025-03-03T15:06:41.081",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "4",
+        "object_repr": "USDT ERC2O",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 81,
+    "fields": {
+        "action_time": "2025-03-03T15:11:27.419",
+        "user": 1,
+        "content_type": 9,
+        "object_id": "5",
+        "object_repr": "USDT TRC20",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 82,
+    "fields": {
+        "action_time": "2025-03-04T07:52:43.813",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\", \"wal_bal\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 83,
+    "fields": {
+        "action_time": "2025-03-04T19:59:36.113",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 84,
+    "fields": {
+        "action_time": "2025-03-05T20:38:50.423",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "4",
+        "object_repr": "Welder",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"fullname\", \"address\", \"wal_bal\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 85,
+    "fields": {
+        "action_time": "2025-03-05T20:41:07.303",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "2",
+        "object_repr": "Btcusdt",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 86,
+    "fields": {
+        "action_time": "2025-03-05T20:42:10.795",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "2",
+        "object_repr": "Btcusdt",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"duration\", \"ex\", \"order\", \"ammount\", \"approve\", \"msg\", \"total\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 87,
+    "fields": {
+        "action_time": "2025-03-06T00:33:55.822",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "3",
+        "object_repr": "LTCUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 88,
+    "fields": {
+        "action_time": "2025-03-06T00:36:16.204",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "4",
+        "object_repr": "LINKUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 89,
+    "fields": {
+        "action_time": "2025-03-06T00:38:07.857",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "5",
+        "object_repr": "BTCUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 90,
+    "fields": {
+        "action_time": "2025-03-06T00:41:17.354",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "6",
+        "object_repr": "BTCUSDT",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"order\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 91,
+    "fields": {
+        "action_time": "2025-03-06T00:42:49.715",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "6",
+        "object_repr": "BTCUSDT",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"approve\", \"total\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 92,
+    "fields": {
+        "action_time": "2025-03-06T00:43:08.307",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "5",
+        "object_repr": "BTCUSDT",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 93,
+    "fields": {
+        "action_time": "2025-03-06T00:48:54.326",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 94,
+    "fields": {
+        "action_time": "2025-03-08T00:41:18.622",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "7",
+        "object_repr": "ADAUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 95,
+    "fields": {
+        "action_time": "2025-03-08T00:43:18.768",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "8",
+        "object_repr": "AMZN",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 96,
+    "fields": {
+        "action_time": "2025-03-08T00:45:27.047",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "9",
+        "object_repr": "BNBUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 97,
+    "fields": {
+        "action_time": "2025-03-08T00:45:41.866",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "8",
+        "object_repr": "AMZN",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 98,
+    "fields": {
+        "action_time": "2025-03-08T00:48:38.036",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 99,
+    "fields": {
+        "action_time": "2025-03-08T00:51:28.545",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "4",
+        "object_repr": "Welder",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 100,
+    "fields": {
+        "action_time": "2025-03-11T23:46:32.225",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "7",
+        "object_repr": "stacey12",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"is_email_verified\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 101,
+    "fields": {
+        "action_time": "2025-03-12T19:29:22.493",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "10",
+        "object_repr": "NEARUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 102,
+    "fields": {
+        "action_time": "2025-03-12T19:31:21.860",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "11",
+        "object_repr": "LTCUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 103,
+    "fields": {
+        "action_time": "2025-03-12T19:33:18.078",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 104,
+    "fields": {
+        "action_time": "2025-03-13T06:44:03.038",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "11",
+        "object_repr": "LTCUSDT",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"approve\", \"msg\", \"total\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 105,
+    "fields": {
+        "action_time": "2025-03-13T06:46:12.308",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 106,
+    "fields": {
+        "action_time": "2025-03-15T15:32:20.958",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "8",
+        "object_repr": "Adelahamidi15",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"username\", \"wal_bal\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 107,
+    "fields": {
+        "action_time": "2025-03-16T12:41:40.072",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "4",
+        "object_repr": "Eric Worre",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 108,
+    "fields": {
+        "action_time": "2025-03-16T19:17:00.271",
+        "user": 1,
+        "content_type": 22,
+        "object_id": "4",
+        "object_repr": "Eric Worre",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 109,
+    "fields": {
+        "action_time": "2025-03-16T20:40:12.061",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "8",
+        "object_repr": "Adelahamidi15",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"wal_bal\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 110,
+    "fields": {
+        "action_time": "2025-03-18T21:11:10.044",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "9",
+        "object_repr": "Kambishamidi",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"wal_bal\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 111,
+    "fields": {
+        "action_time": "2025-03-18T21:13:14.051",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "8",
+        "object_repr": "Adelahamidi15",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"wal_bal\"]}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 112,
+    "fields": {
+        "action_time": "2025-03-18T21:13:16.615",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "8",
+        "object_repr": "Adelahamidi15",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 113,
+    "fields": {
+        "action_time": "2025-03-18T21:15:23.560",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "9",
+        "object_repr": "Kambishamidi",
+        "action_flag": 2,
+        "change_message": "[]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 114,
+    "fields": {
+        "action_time": "2025-03-21T12:56:47.439",
+        "user": 1,
+        "content_type": 19,
+        "object_id": "12",
+        "object_repr": "LTCUSDT",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 115,
+    "fields": {
+        "action_time": "2025-03-21T13:01:07.693",
+        "user": 1,
+        "content_type": 8,
+        "object_id": "3",
+        "object_repr": "Taarideaux",
+        "action_flag": 2,
+        "change_message": "[{\"changed\": {\"fields\": [\"copier\"]}}]"
+    }
+}
+]

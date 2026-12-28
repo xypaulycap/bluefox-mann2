@@ -1,0 +1,183 @@
+{% extends 'dash/base.html' %}
+{% load static %}
+{% load humanize %}
+{% block content %}
+<body>
+    <div id="root">
+        <main>
+            <div class="section section-lg pt-5 pt-md-7 bg-gray-200">
+                <div class="container">
+                    <div class="row pt-5 pt-md-0">
+                        {% include 'dash/head.html' %}
+                        <div class="col-12 col-lg-8">
+                            <div class="row">
+                                <div class="col-12 mb-4">
+                                    <div class="card border-gray-300">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                                <div>
+                                                    <h2 class="h4 mb-1">{{ pool.name }}</h2>
+                                                    <p class="text-muted mb-0">{{ pool.description }}</p>
+                                                </div>
+                                                <a href="{% url 'userurl:staking_pools' %}" class="btn btn-outline-secondary">
+                                                    <i class="fas fa-arrow-left me-2"></i>Back to Pools
+                                                </a>
+                                            </div>
+                                            
+                                            {% if messages %}
+                                                {% for message in messages %}
+                                                    <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                                                        {{ message }}
+                                                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                                    </div>
+                                                {% endfor %}
+                                            {% endif %}
+
+                                            <div class="row mb-4">
+                                                <div class="col-12 col-md-6 mb-3">
+                                                    <div class="card bg-primary text-white">
+                                                        <div class="card-body text-center">
+                                                            <h3 class="h2 mb-1">{{ pool.apy }}%</h3>
+                                                            <p class="mb-0">Annual Percentage Yield</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-md-6 mb-3">
+                                                    <div class="card bg-success text-white">
+                                                        <div class="card-body text-center">
+                                                            <h3 class="h2 mb-1">{{ pool.lock_period }}</h3>
+                                                            <p class="mb-0">Days Lock Period</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <div class="row mb-4">
+                                                <div class="col-12 col-md-6">
+                                                    <div class="card border-gray-300">
+                                                        <div class="card-body">
+                                                            <h6 class="card-title">Stake Requirements</h6>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Minimum Stake:</span>
+                                                                <span class="fw-bold">${{ pool.min_stake|floatformat:2 }}</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between">
+                                                                <span class="text-muted">Maximum Stake:</span>
+                                                                <span class="fw-bold">${{ pool.max_stake|floatformat:2 }}</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-md-6">
+                                                    <div class="card border-gray-300">
+                                                        <div class="card-body">
+                                                            <h6 class="card-title">Your Wallet</h6>
+                                                            <div class="d-flex justify-content-between">
+                                                                <span class="text-muted">Available Balance:</span>
+                                                                <span class="fw-bold text-success">${{ user.wal_bal|floatformat:2|intcomma }}</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Stake Form -->
+                                            <div class="card border-gray-300">
+                                                <div class="card-body">
+                                                    <h5 class="card-title mb-3">Create New Stake</h5>
+                                                    <form method="post" action="{% url 'userurl:create_stake' pool.slug %}">
+                                                        {% csrf_token %}
+                                                        <div class="mb-3">
+                                                            <label for="amount" class="form-label">Stake Amount ($)</label>
+                                                            <input type="number" 
+                                                                   class="form-control" 
+                                                                   id="amount" 
+                                                                   name="amount" 
+                                                                   min="{{ pool.min_stake }}" 
+                                                                   max="{{ pool.max_stake }}"
+                                                                   step="0.01"
+                                                                   placeholder="Enter amount to stake"
+                                                                   required>
+                                                            <div class="form-text">
+                                                                Minimum: ${{ pool.min_stake|floatformat:2 }} | Maximum: ${{ pool.max_stake|floatformat:2 }}
+                                                            </div>
+                                                        </div>
+                                                        
+                                                        <div class="alert alert-info">
+                                                            <h6 class="alert-heading">Stake Summary</h6>
+                                                            <div class="row">
+                                                                <div class="col-6">
+                                                                    <small class="text-muted">APY:</small><br>
+                                                                    <strong>{{ pool.apy }}%</strong>
+                                                                </div>
+                                                                <div class="col-6">
+                                                                    <small class="text-muted">Lock Period:</small><br>
+                                                                    <strong>{{ pool.lock_period }} days</strong>
+                                                                </div>
+                                                            </div>
+                                                            <hr>
+                                                            <p class="mb-0">
+                                                                <small>Your funds will be locked for {{ pool.lock_period }} days and earn {{ pool.apy }}% APY. 
+                                                                You can claim rewards anytime during the lock period.</small>
+                                                            </p>
+                                                        </div>
+                                                        
+                                                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                                                            <i class="fas fa-coins me-2"></i>Stake Now
+                                                        </button>
+                                                    </form>
+                                                </div>
+                                            </div>
+
+                                            <!-- User's Existing Stakes in this Pool -->
+                                            {% if user_stakes %}
+                                            <div class="card border-gray-300 mt-4">
+                                                <div class="card-body">
+                                                    <h5 class="card-title mb-3">Your Stakes in this Pool</h5>
+                                                    <div class="table-responsive">
+                                                        <table class="table table-hover">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Amount</th>
+                                                                    <th>Status</th>
+                                                                    <th>Start Date</th>
+                                                                    <th>End Date</th>
+                                                                    <th>Actions</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                {% for stake in user_stakes %}
+                                                                <tr>
+                                                                    <td>${{ stake.amount|floatformat:2 }}</td>
+                                                                    <td>
+                                                                        <span class="badge bg-{% if stake.status == 'active' %}success{% elif stake.status == 'completed' %}info{% else %}secondary{% endif %}">
+                                                                            {{ stake.status|title }}
+                                                                        </span>
+                                                                    </td>
+                                                                    <td>{{ stake.start_date|date:"M d, Y" }}</td>
+                                                                    <td>{{ stake.end_date|date:"M d, Y" }}</td>
+                                                                    <td>
+                                                                        <a href="{% url 'userurl:stake_detail' stake.id %}" class="btn btn-sm btn-outline-primary">
+                                                                            View Details
+                                                                        </a>
+                                                                    </td>
+                                                                </tr>
+                                                                {% endfor %}
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+{% endblock content %}

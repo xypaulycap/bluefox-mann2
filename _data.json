@@ -1,0 +1,1216 @@
+[
+{
+    "model": "user.customuser",
+    "pk": 1,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$8NMeY6bdOYx4$2QkGyM/uVKa31B0T83CXogOdpTCHvAexMJIEcLx6UQ4=",
+        "last_login": "2025-03-25T09:55:07.384",
+        "is_superuser": true,
+        "username": "admin",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2025-03-01T09:15:14",
+        "fullname": "admin",
+        "phone": "987654321",
+        "country": "0",
+        "sex": "0",
+        "address": "0",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "https://res.cloudinary.com/danmybn7o/image/upload/v1649117194/media_cdn/pro_neycaw.png",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 2,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$vL6qqs9AEDRu$dqIEokqod3K3uyVZ+ycz/QKn2LGD9P0XwX0QYq85uaE=",
+        "last_login": "2025-03-01T16:03:20.255",
+        "is_superuser": false,
+        "username": "karlthomas ",
+        "first_name": "",
+        "last_name": "",
+        "email": "karlthomas2331@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-01T15:56:44.539",
+        "fullname": "karl",
+        "phone": "1124453773",
+        "country": "United States of America",
+        "sex": "male",
+        "address": "19th street",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/441545018_790762113150399_7207764874824234793_n_mla32d",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 3,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$GUaRTnH5lhiM$doBaLJydzfvl3p42fyku2u2zjX81FmIxQxY7f2J9K18=",
+        "last_login": "2025-03-25T13:44:00.714",
+        "is_superuser": false,
+        "username": "Taarideaux",
+        "first_name": "",
+        "last_name": "",
+        "email": "tarideaux@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-04T06:41:14",
+        "fullname": "Tiffaney Rideaux",
+        "phone": "3026504818",
+        "country": "United States of America",
+        "sex": "female",
+        "address": "1549 SE County Road 3137",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "66525",
+        "wal_bal": "644",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_0027_mdxxtg",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 4,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$9VyURUOaEXVM$J6JAhi+8jUhe//bjmcllLReq6OBod3TSMcqPZtwC16U=",
+        "last_login": "2025-03-05T20:36:47",
+        "is_superuser": false,
+        "username": "Welder",
+        "first_name": "",
+        "last_name": "",
+        "email": "fweldeer@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-05T20:29:35",
+        "fullname": "Frank",
+        "phone": "8065148609",
+        "country": "United States of America",
+        "sex": "female",
+        "address": "19th street",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "55120",
+        "wal_bal": "8500",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_5516_jkfjir",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 5,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$amNUi62BjvDm$5MItM4ftoEcTz2HQ7x8Daj43Okzip+VuSmL7dJ7ff0A=",
+        "last_login": "2025-03-08T01:38:22.821",
+        "is_superuser": false,
+        "username": "Guido",
+        "first_name": "",
+        "last_name": "",
+        "email": "r_barron@comcast.net",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-08T01:19:00.234",
+        "fullname": "Rene Barron",
+        "phone": "206-335-4953",
+        "country": "United States of America",
+        "sex": "male",
+        "address": "6408 Steilacoom Blvd SW",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/Screenshot_2025-02-01_at_11.38.16AM_css1b0",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 6,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$y3yhfdWxF0yj$TpG0n6d1ahxMj9Ylwfjk5S76QRMHnIgSuplDLW95hrw=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "Sain",
+        "first_name": "",
+        "last_name": "",
+        "email": "western-layout.4j@icloud.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-10T20:29:38.881",
+        "fullname": "Ryan",
+        "phone": "5097030538",
+        "country": "United States of America",
+        "sex": "male",
+        "address": "125 N Pittsburg ",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/image_rhwxmz",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 7,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$mDeHFqZXRdsg$LYubrGMcBT2fx9Il0DpHWJjGUDafyejhWzI8e8s+hQ8=",
+        "last_login": "2025-03-12T19:25:14.787",
+        "is_superuser": false,
+        "username": "stacey12",
+        "first_name": "",
+        "last_name": "",
+        "email": "ra641769@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-11T23:45:36",
+        "fullname": "stacey rogers",
+        "phone": "122344556",
+        "country": "Austria",
+        "sex": "male",
+        "address": "19th street",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_8653_mj2btl",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 8,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$BKxBJ8VKJbjX$uph8/luoOfabsqPf2JPp/dCo2hIfr76vbCnn70CHd7I=",
+        "last_login": "2025-03-17T20:36:42",
+        "is_superuser": false,
+        "username": "Adelahamidi15",
+        "first_name": "",
+        "last_name": "",
+        "email": "adelahamidi15@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-15T03:09:35",
+        "fullname": "Adela Hamidi",
+        "phone": "+49 176 55746151",
+        "country": "Germany",
+        "sex": "female",
+        "address": "Tonndorfer Hauptstrasse 147a",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "0",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG-20250315-WA0001_grlkfs",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.customuser",
+    "pk": 9,
+    "fields": {
+        "password": "pbkdf2_sha256$150000$KcBmCSgk7BKP$ieMyobVWoVk/wBfqVnk/rskpFScqPjceI3z/ogaJFAk=",
+        "last_login": "2025-03-18T05:45:28",
+        "is_superuser": false,
+        "username": "Kambishamidi",
+        "first_name": "",
+        "last_name": "",
+        "email": "kambishamidi17@gmail.com",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-03-17T20:25:02",
+        "fullname": "Kambiz Ahmad Rashid Hamidi",
+        "phone": "+4917658855078",
+        "country": "Germany",
+        "sex": "male",
+        "address": "Tonndorfer Hauptstrasse 147a",
+        "active_inv": "0",
+        "active_trade": "0",
+        "copier": "0",
+        "wal_bal": "12064",
+        "demon": "10,000",
+        "btc": "0.00",
+        "image": "media_cdn/IMG_20191125_205344_701_uobc2t",
+        "is_email_verified": true,
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 1,
+    "fields": {
+        "name": "EURUSD",
+        "link": "FX:EURUSD",
+        "slug": "eurusd",
+        "category": "FX"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 2,
+    "fields": {
+        "name": "NVDA",
+        "link": "NASDAQ:NVDA",
+        "slug": "nvda",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 3,
+    "fields": {
+        "name": "TSLA",
+        "link": "NASDAQ:TSLA",
+        "slug": "tsla",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 4,
+    "fields": {
+        "name": "APPL",
+        "link": "NASDAQ:APPL",
+        "slug": "appl",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 5,
+    "fields": {
+        "name": "AMZN",
+        "link": "NASDAQ:AMZN",
+        "slug": "amzn",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 6,
+    "fields": {
+        "name": "META",
+        "link": "NASDAQ:META",
+        "slug": "meta",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 7,
+    "fields": {
+        "name": "MSFT",
+        "link": "NASDAQ:MSFT",
+        "slug": "msft",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 8,
+    "fields": {
+        "name": "AMD",
+        "link": "NASDAQ:AMD",
+        "slug": "amd",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 9,
+    "fields": {
+        "name": "GOOGL",
+        "link": "NASDAQ:GOOGL",
+        "slug": "googl",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 10,
+    "fields": {
+        "name": "COIN",
+        "link": "NASDAQ:COIN",
+        "slug": "coin",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 11,
+    "fields": {
+        "name": "NFLX",
+        "link": "NASDAQ:NFLX",
+        "slug": "nflx",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 12,
+    "fields": {
+        "name": "BABA",
+        "link": "NYSE:BABA",
+        "slug": "baba",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 13,
+    "fields": {
+        "name": "INTC",
+        "link": "NASDAQ:INTC",
+        "slug": "intc",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 14,
+    "fields": {
+        "name": "MARA",
+        "link": "NASDAQ:MARA",
+        "slug": "mara",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 15,
+    "fields": {
+        "name": "HOOD",
+        "link": "NASDAQ:HOOD",
+        "slug": "hood",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 16,
+    "fields": {
+        "name": "HIMS",
+        "link": "NYSE:HIMS",
+        "slug": "hims",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 17,
+    "fields": {
+        "name": "SOFI",
+        "link": "NASDAQ:SOFI",
+        "slug": "sofi",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 18,
+    "fields": {
+        "name": "PYPL",
+        "link": "NASDAQ:PYPL",
+        "slug": "pypl",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 19,
+    "fields": {
+        "name": "GME",
+        "link": "NYSE:GME",
+        "slug": "gme",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 20,
+    "fields": {
+        "name": "WMT",
+        "link": "NYSE:WMT",
+        "slug": "wmt",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 21,
+    "fields": {
+        "name": "SNOW",
+        "link": "NYSE:SNOW",
+        "slug": "snow",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 22,
+    "fields": {
+        "name": "CRWD",
+        "link": "NASDAQ:CRWD",
+        "slug": "crwd",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 23,
+    "fields": {
+        "name": "COST",
+        "link": "NASDAQ:COST",
+        "slug": "cost",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 24,
+    "fields": {
+        "name": "UBER",
+        "link": "NYSE:UBER",
+        "slug": "uber",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 25,
+    "fields": {
+        "name": "BAC",
+        "link": "NYSE:BAC",
+        "slug": "bac",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 26,
+    "fields": {
+        "name": "SHOP",
+        "link": "NYSE:SHOP",
+        "slug": "shop",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 27,
+    "fields": {
+        "name": "RDDT",
+        "link": "NYSE:RDDT",
+        "slug": "rddt",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 28,
+    "fields": {
+        "name": "DELL",
+        "link": "NYSE:DELL",
+        "slug": "dell",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 29,
+    "fields": {
+        "name": "ADBE",
+        "link": "NASDAQ:ADBE",
+        "slug": "adbe",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 30,
+    "fields": {
+        "name": "QCOM",
+        "link": "NASDAQ:QCOM",
+        "slug": "qcom",
+        "category": "S"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 31,
+    "fields": {
+        "name": "BTCUSDT",
+        "link": "BINANCE:BTCUSDT",
+        "slug": "btcusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 32,
+    "fields": {
+        "name": "AAVEUSDT",
+        "link": "BINANCE:AAVEUSD",
+        "slug": "aaveusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 34,
+    "fields": {
+        "name": "C98USDT",
+        "link": "BINANCE:C98USDT",
+        "slug": "c98usdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 35,
+    "fields": {
+        "name": "SUSHIUSDT",
+        "link": "BINANCE:SUSHIUSD",
+        "slug": "sushiusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 36,
+    "fields": {
+        "name": "ETHBTC",
+        "link": "BINANCE:ETHBTC",
+        "slug": "ethbtc",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 37,
+    "fields": {
+        "name": "CELOUSDT",
+        "link": "BINANCE:CELOUSDT",
+        "slug": "celousdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 38,
+    "fields": {
+        "name": "VETUSDT",
+        "link": "BINANCE:VETUSDT",
+        "slug": "vetusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 39,
+    "fields": {
+        "name": "NEARUSDT",
+        "link": "BINANCE:NEARUSDT",
+        "slug": "nearusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 40,
+    "fields": {
+        "name": "EOSUSDT",
+        "link": "BINANCE:EOSUSDT",
+        "slug": "eosusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 41,
+    "fields": {
+        "name": "ICPUSDT",
+        "link": "BINANCE:ICPUSDT",
+        "slug": "icpusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 42,
+    "fields": {
+        "name": "LTCUSDT",
+        "link": "BINANCE:LTCUSDT",
+        "slug": "ltcusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 43,
+    "fields": {
+        "name": "TRXUSDT",
+        "link": "BINANCE:TRXUSDT",
+        "slug": "trxusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 44,
+    "fields": {
+        "name": "EGLDUSDT",
+        "link": "BINANCE:EGLDUSDT",
+        "slug": "egldusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 45,
+    "fields": {
+        "name": "AXSUSDT",
+        "link": "AXSUSDT",
+        "slug": "axsusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 46,
+    "fields": {
+        "name": "SHIBUSDT",
+        "link": "BYBIT:SHIBUSDT",
+        "slug": "shibusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 47,
+    "fields": {
+        "name": "ALGOUSDT",
+        "link": "BINANCE:ALGOUSDT",
+        "slug": "algousdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 48,
+    "fields": {
+        "name": "LINKUSDT",
+        "link": "BINANCE:LINKUSDT",
+        "slug": "linkusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 49,
+    "fields": {
+        "name": "ONEUSDT",
+        "link": "BINANCE:ONEUSDT",
+        "slug": "oneusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 50,
+    "fields": {
+        "name": "MATICUSDT",
+        "link": "COINBASE:MATICUSDT",
+        "slug": "maticusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 51,
+    "fields": {
+        "name": "DOGEUSDT",
+        "link": "BINANCE:DOGEUSDT",
+        "slug": "dogeusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 52,
+    "fields": {
+        "name": "SLPUSDT",
+        "link": "BINANCE:SLPUSDT",
+        "slug": "slpusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 53,
+    "fields": {
+        "name": "CELRUSDT",
+        "link": "BINANCE:CELRUSD",
+        "slug": "celrusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 54,
+    "fields": {
+        "name": "ATOMUSDT",
+        "link": "BINANCE:ATOMUSDT",
+        "slug": "atomusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 55,
+    "fields": {
+        "name": "XTZUSDT",
+        "link": "BINANCE:XTZUSDT",
+        "slug": "xtzusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 56,
+    "fields": {
+        "name": "BNBUSDT",
+        "link": "BINANCE:BNBUSDT",
+        "slug": "bnbusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 57,
+    "fields": {
+        "name": "FTMUSDT",
+        "link": "BINANCEUS:FTMUSDT",
+        "slug": "ftmusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 58,
+    "fields": {
+        "name": "COTIUSDT",
+        "link": "BINANCE:COTIUSD",
+        "slug": "cotiusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 59,
+    "fields": {
+        "name": "XRPUSDT",
+        "link": "BINANCE:XRPUSDT",
+        "slug": "xrpusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 60,
+    "fields": {
+        "name": "LUNAUSDT",
+        "link": "BINANCE:LUNAUSDT",
+        "slug": "lunausdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 61,
+    "fields": {
+        "name": "DOTUSDT",
+        "link": "BINANCE:DOTUSDT",
+        "slug": "dotusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 62,
+    "fields": {
+        "name": "AVAXUSDT",
+        "link": "BINANCE:AVAXUSDT",
+        "slug": "avaxusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 63,
+    "fields": {
+        "name": "SOLUSDT",
+        "link": "BINANCE:SOLUSDT",
+        "slug": "solusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 64,
+    "fields": {
+        "name": "ADAUSDT",
+        "link": "BINANCE:ADAUSDT",
+        "slug": "adausdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.stock",
+    "pk": 65,
+    "fields": {
+        "name": "ETHUSDT",
+        "link": "BINANCE:ETHUSDT",
+        "slug": "ethusdt",
+        "category": "C"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 1,
+    "fields": {
+        "user": 4,
+        "name": "SHIBUSDT",
+        "profit": "10",
+        "duration": "5hours",
+        "ex": "market execution",
+        "order": "market execution",
+        "ammount": "500",
+        "approve": false,
+        "created": "2025-03-05T20:39:10.310",
+        "msg": "Running",
+        "total": "-----"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 2,
+    "fields": {
+        "user": 4,
+        "name": "Btcusdt",
+        "profit": "20",
+        "duration": "2 minutes",
+        "ex": "Market execution",
+        "order": "Market executions",
+        "ammount": "1000",
+        "approve": true,
+        "created": "2025-03-05T20:41:07.157",
+        "msg": "Won",
+        "total": "1500"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 3,
+    "fields": {
+        "user": 3,
+        "name": "LTCUSDT",
+        "profit": "45",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "4000",
+        "approve": true,
+        "created": "2025-03-06T00:33:55.665",
+        "msg": "Won",
+        "total": "5800"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 4,
+    "fields": {
+        "user": 3,
+        "name": "LINKUSDT",
+        "profit": "55",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "3500",
+        "approve": true,
+        "created": "2025-03-06T00:36:16.062",
+        "msg": "Won",
+        "total": "5425"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 5,
+    "fields": {
+        "user": 3,
+        "name": "BTCUSDT",
+        "profit": "75",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-06T00:38:07.716",
+        "msg": "Won",
+        "total": "8750"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 6,
+    "fields": {
+        "user": 4,
+        "name": "BTCUSDT",
+        "profit": "75",
+        "duration": "5hours",
+        "ex": "market execution",
+        "order": "Buy",
+        "ammount": "1000",
+        "approve": true,
+        "created": "2025-03-06T00:40:28.081",
+        "msg": "Running",
+        "total": "7500"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 7,
+    "fields": {
+        "user": 3,
+        "name": "ADAUSDT",
+        "profit": "75",
+        "duration": "30minutes",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "4000",
+        "approve": true,
+        "created": "2025-03-08T00:41:18.478",
+        "msg": "Won",
+        "total": "7000"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 8,
+    "fields": {
+        "user": 3,
+        "name": "AMZN",
+        "profit": "70",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-08T00:43:18.624",
+        "msg": "Won",
+        "total": "8500"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 9,
+    "fields": {
+        "user": 3,
+        "name": "BNBUSDT",
+        "profit": "55",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "Buy",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-08T00:45:26.904",
+        "msg": "Won",
+        "total": "7750"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 10,
+    "fields": {
+        "user": 3,
+        "name": "NEARUSDT",
+        "profit": "75",
+        "duration": "1hour",
+        "ex": "Market Execution",
+        "order": "sell",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-12T19:29:22.349",
+        "msg": "Won",
+        "total": "8750"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 11,
+    "fields": {
+        "user": 3,
+        "name": "LTCUSDT",
+        "profit": "45",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "sell",
+        "ammount": "5000",
+        "approve": true,
+        "created": "2025-03-12T19:31:21.715",
+        "msg": "Won",
+        "total": "7250"
+    }
+},
+{
+    "model": "user.trade",
+    "pk": 12,
+    "fields": {
+        "user": 3,
+        "name": "LTCUSDT",
+        "profit": "45",
+        "duration": "5hours",
+        "ex": "Market Execution",
+        "order": "sell",
+        "ammount": "12000",
+        "approve": true,
+        "created": "2025-03-21T12:56:47.296",
+        "msg": "Won",
+        "total": "17400"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 1,
+    "fields": {
+        "name": "Bitcoin",
+        "wallet": "bc1qp2lfsj9yfg78jk3yyrp2zzjcw52k2pfsxgy483",
+        "image": "media_cdn/download_vgvevn",
+        "visible": true,
+        "slug": "bitcoin"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 2,
+    "fields": {
+        "name": "Ethereum",
+        "wallet": "0x1637a88f5200570c7672b8c84890D3e71f7DCB5c",
+        "image": "media_cdn/eth_dhxhuk",
+        "visible": true,
+        "slug": "ethereum"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 3,
+    "fields": {
+        "name": "Litecoin",
+        "wallet": "Lbz6hoqGYnrd6o2nJENMVgUdYDy7AB1Pmg",
+        "image": "media_cdn/litecoin_wv4jsj",
+        "visible": true,
+        "slug": "litecoin"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 4,
+    "fields": {
+        "name": "USDT ERC2O",
+        "wallet": "0x1637a88f5200570c7672b8c84890D3e71f7DCB5c",
+        "image": "media_cdn/erc_imprpz",
+        "visible": true,
+        "slug": "usdt-erc2o"
+    }
+},
+{
+    "model": "user.pay_method",
+    "pk": 5,
+    "fields": {
+        "name": "USDT TRC20",
+        "wallet": "TG5kJzGZQQ6ug2WSMvri9waDzDkkHC79bB",
+        "image": "media_cdn/TRC_g3ahig",
+        "visible": true,
+        "slug": "usdt-trc20"
+    }
+},
+{
+    "model": "user.copypro",
+    "pk": 1,
+    "fields": {
+        "fullname": "Mark Cuban",
+        "my_equity": "256,170",
+        "to_equity": "12,218,490",
+        "profit": "10,218,490",
+        "loss": "107,850",
+        "track_id": "665488901",
+        "risk": "10",
+        "min": "25000",
+        "copiers": "1809",
+        "image": "media_cdn/IMG_5340_2_l3nlvy",
+        "join": "2023-04-28T07:19:44",
+        "slug": "mark-cuban"
+    }
+},
+{
+    "model": "user.copypro",
+    "pk": 4,
+    "fields": {
+        "fullname": "Eric Worre",
+        "my_equity": "256170",
+        "to_equity": "12216490",
+        "profit": "1021249",
+        "loss": "84800",
+        "track_id": "443657882",
+        "risk": "10",
+        "min": "10000",
+        "copiers": "1860",
+        "image": "media_cdn/eric_y9lfqg",
+        "join": "2023-04-01T18:00:00",
+        "slug": "eric-worre"
+    }
+}
+]

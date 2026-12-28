@@ -1,0 +1,196 @@
+{% extends 'dash/base.html' %}
+{% load static %}
+{% load humanize %}
+{% block content %}
+<body>
+    <div id="root">
+        <main>
+            <div class="section section-lg pt-5 pt-md-7 bg-gray-200">
+                <div class="container">
+                    <div class="row pt-5 pt-md-0">
+                        {% include 'dash/head.html' %}
+                        <div class="col-12 col-lg-8">
+                            <div class="row">
+                                <div class="col-12 mb-4">
+                                    <div class="card border-gray-300">
+                                        <div class="card-body">
+                                            <div class="d-flex justify-content-between align-items-center mb-4">
+                                                <div>
+                                                    <h2 class="h4 mb-1">{{ stake.pool.name }}</h2>
+                                                    <p class="text-muted mb-0">Stake Details</p>
+                                                </div>
+                                                <a href="{% url 'userurl:my_stakes' %}" class="btn btn-outline-secondary">
+                                                    <i class="fas fa-arrow-left me-2"></i>Back to My Stakes
+                                                </a>
+                                            </div>
+                                            
+                                            {% if messages %}
+                                                {% for message in messages %}
+                                                    <div class="alert alert-{{ message.tags }} alert-dismissible fade show" role="alert">
+                                                        {{ message }}
+                                                        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                                                    </div>
+                                                {% endfor %}
+                                            {% endif %}
+
+                                            <!-- Stake Overview -->
+                                            <div class="row mb-4">
+                                                <div class="col-12 col-md-6 mb-3">
+                                                    <div class="card bg-primary text-white">
+                                                        <div class="card-body text-center">
+                                                            <h3 class="h2 mb-1">${{ stake.amount|floatformat:2 }}</h3>
+                                                            <p class="mb-0">Staked Amount</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-md-6 mb-3">
+                                                    <div class="card bg-success text-white">
+                                                        <div class="card-body text-center">
+                                                            <h3 class="h2 mb-1">{{ stake.apy }}%</h3>
+                                                            <p class="mb-0">Annual Percentage Yield</p>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Stake Information -->
+                                            <div class="row mb-4">
+                                                <div class="col-12 col-md-6">
+                                                    <div class="card border-gray-300">
+                                                        <div class="card-body">
+                                                            <h6 class="card-title">Stake Information</h6>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Status:</span>
+                                                                <span class="badge bg-{% if stake.status == 'active' %}success{% elif stake.status == 'completed' %}info{% else %}secondary{% endif %}">
+                                                                    {{ stake.status|title }}
+                                                                </span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Start Date:</span>
+                                                                <span class="fw-bold">{{ stake.start_date|date:"M d, Y H:i" }}</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">End Date:</span>
+                                                                <span class="fw-bold">{{ stake.end_date|date:"M d, Y H:i" }}</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Lock Period:</span>
+                                                                <span class="fw-bold">{{ stake.lock_period }} days</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between">
+                                                                <span class="text-muted">Days Remaining:</span>
+                                                                <span class="fw-bold {% if stake.days_remaining == 0 %}text-success{% else %}text-warning{% endif %}">
+                                                                    {{ stake.days_remaining }} days
+                                                                </span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-12 col-md-6">
+                                                    <div class="card border-gray-300">
+                                                        <div class="card-body">
+                                                            <h6 class="card-title">Rewards Information</h6>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Total Rewards:</span>
+                                                                <span class="fw-bold text-success">${{ stake.total_rewards|floatformat:2 }}</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Claimed Rewards:</span>
+                                                                <span class="fw-bold text-info">${{ stake.claimed_rewards|floatformat:2 }}</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between mb-2">
+                                                                <span class="text-muted">Available to Claim:</span>
+                                                                <span class="fw-bold text-warning">${{ stake.total_rewards|add:stake.claimed_rewards|floatformat:2 }}</span>
+                                                            </div>
+                                                            <div class="d-flex justify-content-between">
+                                                                <span class="text-muted">Daily Reward:</span>
+                                                                <span class="fw-bold">${{ stake.daily_reward|floatformat:2 }}</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Action Buttons -->
+                                            {% if stake.status == 'active' %}
+                                            <div class="row mb-4">
+                                                <div class="col-12">
+                                                    <div class="card border-gray-300">
+                                                        <div class="card-body">
+                                                            <h6 class="card-title">Actions</h6>
+                                                            <div class="d-flex gap-2 flex-wrap">
+                                                                {% if stake.total_rewards > stake.claimed_rewards %}
+                                                                <a href="{% url 'userurl:claim_rewards' stake.id %}" class="btn btn-success">
+                                                                    <i class="fas fa-gift me-2"></i>Claim Rewards (${{ stake.total_rewards|add:stake.claimed_rewards|floatformat:2 }})
+                                                                </a>
+                                                                {% endif %}
+                                                                
+                                                                {% if not stake.is_locked %}
+                                                                <a href="{% url 'userurl:unstake' stake.id %}" class="btn btn-warning" 
+                                                                   onclick="return confirm('Are you sure you want to unstake ${{ stake.amount }}? This action cannot be undone.')">
+                                                                    <i class="fas fa-unlock me-2"></i>Unstake (${{ stake.amount|floatformat:2 }})
+                                                                </a>
+                                                                {% else %}
+                                                                <button class="btn btn-secondary" disabled>
+                                                                    <i class="fas fa-lock me-2"></i>Locked ({{ stake.days_remaining }} days remaining)
+                                                                </button>
+                                                                {% endif %}
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            {% endif %}
+
+                                            <!-- Rewards History -->
+                                            {% if rewards %}
+                                            <div class="card border-gray-300">
+                                                <div class="card-body">
+                                                    <h5 class="card-title mb-3">Rewards History</h5>
+                                                    <div class="table-responsive">
+                                                        <table class="table table-hover">
+                                                            <thead>
+                                                                <tr>
+                                                                    <th>Date</th>
+                                                                    <th>Amount</th>
+                                                                    <th>Status</th>
+                                                                </tr>
+                                                            </thead>
+                                                            <tbody>
+                                                                {% for reward in rewards %}
+                                                                <tr>
+                                                                    <td>{{ reward.reward_date|date:"M d, Y" }}</td>
+                                                                    <td>${{ reward.amount|floatformat:2 }}</td>
+                                                                    <td>
+                                                                        <span class="badge bg-{% if reward.claimed %}success{% else %}warning{% endif %}">
+                                                                            {% if reward.claimed %}Claimed{% else %}Pending{% endif %}
+                                                                        </span>
+                                                                    </td>
+                                                                </tr>
+                                                                {% endfor %}
+                                                            </tbody>
+                                                        </table>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            {% else %}
+                                            <div class="card border-gray-300">
+                                                <div class="card-body text-center py-4">
+                                                    <i class="fas fa-gift fa-2x text-muted mb-3"></i>
+                                                    <h6 class="text-muted">No Rewards Yet</h6>
+                                                    <p class="text-muted mb-0">Rewards will appear here as they are generated.</p>
+                                                </div>
+                                            </div>
+                                            {% endif %}
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+{% endblock content %}
