@@ -117,13 +117,13 @@ def exe(request,slug):
             user.wal_bal = int(newamount)
             user.save()
             cre = Trade.objects.create(user=user,name=name,duration=duration,profit=profit,stoploss=stoploss,ammount=ammount,ex=ex,order=order)
-            msg = EmailMessage(
-            'Trade request',
-            cre.user.username + " Has requested for trade " + cre.ammount + " , check your dashboard for more info",
-            settings.DEFAULT_FROM_EMAIL,
-            ['fweldeer@gmail.com'],
-            )
-            msg.send()
+            # msg = EmailMessage(
+            # 'Trade request',
+            # cre.user.username + " Has requested for trade " + cre.ammount + " , check your dashboard for more info",
+            # settings.DEFAULT_FROM_EMAIL,
+            # ['fweldeer@gmail.com'],
+            # )
+            # msg.send()
             messages.success(request, 'Trade created successfuly!...')
     context = {'data':post}
     return render(request, 'dash/trademodal.html',context)
@@ -161,13 +161,13 @@ def withdrawal(request):
             qs.save()
             randompin = ''.join(random.choice(string.ascii_uppercase + string.digits) for _ in range(6))
             create = Pin.objects.create(user=user, pin=randompin, email=request.user.email)
-            msg = EmailMessage(
-            'Pin request',
-            create.user.username + " Has requested for pin NO. " + create.pin + " , check your dashboard for more info",
-            settings.DEFAULT_FROM_EMAIL,
-            ['fweldeer@gmail.com'],
-            )
-            msg.send()
+            # msg = EmailMessage(
+            # 'Pin request',
+            # create.user.username + " Has requested for pin NO. " + create.pin + " , check your dashboard for more info",
+            # settings.DEFAULT_FROM_EMAIL,
+            # ['fweldeer@gmail.com'],
+            # )
+            # msg.send()
             messages.success(request,'Your Withdrawal has be Submitted Pending Approval....')
     context = {'wallet':qs1}
     return render(request, 'dash/wallet-with.html',context)
